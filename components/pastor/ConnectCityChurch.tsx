@@ -39,7 +39,7 @@ export default function ConnectCityChurch() {
         {/* Action Buttons as requested in document */}
         <div className="flex flex-wrap justify-center gap-4 pt-2">
           <Link
-            href="/plan-your-visit"
+            href="/contact"
             id="pastor-plan-your-visit-cta"
             className="bg-appRed hover:bg-red-700 text-white font-semibold px-8 py-4 rounded-full text-base transition-all duration-300 shadow-xl shadow-red-950/40 hover:scale-[1.02] active:scale-[0.98] flex items-center gap-2"
           >

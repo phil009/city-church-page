@@ -56,25 +56,25 @@ const pillars = [
 
 const featuredTeachings = [
   {
-    title: "Becoming a Change Agent: Walking in Divine Influence",
-    series: "Change Agents Series",
-    duration: "48 mins",
-    summary: "How ordinary believers are positioned by God to bring supernatural answers to cultural and societal challenges.",
-    videoId: "kJQP7kiw5Fk",
+    title: "The Aftermath",
+    series: "Pastor Tony Aleogena-Raphael",
+    duration: "Dec 27, 2026",
+    summary: "A timely message from Lead Pastor Tony Aleogena-Raphael on walking faithfully in God's purpose and living out the reality of Christ.",
+    videoId: "a1YaIOq_OEg",
   },
   {
-    title: "Living as Salt & Light in the Marketplace",
-    series: "Kingdom Life",
-    duration: "52 mins",
-    summary: "Practical frameworks for Christian professionals to stand out without compromising biblical convictions.",
-    videoId: "3JZ_D3ELwOQ",
+    title: "The Move of God",
+    series: "Pastor Tony Aleogena-Raphael",
+    duration: "Dec 20, 2026",
+    summary: "Understanding how God moves in our lives and church community, and positioning our hearts to respond in faith and obedience.",
+    videoId: "SmPoki1z3o0",
   },
   {
-    title: "You, Your Money and God",
-    series: "Stewardship & Wealth",
-    duration: "Store Special",
-    summary: "Breaking financial lack through revelation, kingdom diligence, and purposeful capital stewardship.",
-    videoId: "bHQq00Wl3pA",
+    title: "Annual Thanksgiving Service",
+    series: "City Church Calabar",
+    duration: "Dec 6, 2026",
+    summary: "Celebrating God's faithfulness together as a church family with worship, gratitude and the Word at The Big Tent.",
+    videoId: "uEXtM6Gtzss",
   },
 ];
 
@@ -188,13 +188,15 @@ export default function TeachingShapingLives() {
                 </div>
 
                 <div className="pt-2">
-                  <Link
-                    href={`/live?sermon=${item.videoId}`}
+                  <a
+                    href={`https://www.youtube.com/watch?v=${item.videoId}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-white hover:text-appRed transition-colors"
                   >
                     <span>Watch Message</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
                 </div>
               </div>
             ))}

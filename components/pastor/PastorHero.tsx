@@ -108,7 +108,7 @@ export default function PastorHero() {
             </a>
 
             <Link
-              href="/plan-your-visit"
+              href="/contact"
               className="border border-zinc-700 hover:border-zinc-500 bg-zinc-900/80 hover:bg-zinc-800 text-white font-semibold px-6 py-3.5 rounded-full text-sm sm:text-base transition-all duration-200 shadow-sm"
             >
               Plan Your Visit
